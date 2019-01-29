@@ -1,4 +1,9 @@
 Welcome to the ASE_Lab_Assignments wiki!
+
+## Description :
+
+Here I have installed all the necessary softwares which are going to be used for this course and taken the screenshots of each and every software/application below.
+
 ## Github screenshots :
 
 ![](https://github.com/kusamdinesh/ASE_Lab_Assignments/blob/master/lab1/documentation/Github.JPG)
@@ -6,6 +11,14 @@ Welcome to the ASE_Lab_Assignments wiki!
 ## GitBash Screenshots :
 
 ![](https://github.com/kusamdinesh/ASE_Lab_Assignments/blob/master/lab1/documentation/GitBash.JPG)
+
+## Documentation part of GitHub in Local machine :
+
+![](https://github.com/kusamdinesh/ASE_Lab_Assignments/blob/master/lab1/documentation/Documentaion%20part%20of%20GitHub.JPG)
+
+## GitHub Repository :
+
+![](https://github.com/kusamdinesh/ASE_Lab_Assignments/blob/master/lab1/documentation/GitHub%20Repository.JPG)
 
 ## ZenHub Screenshots :
 
