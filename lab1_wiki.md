@@ -4,7 +4,7 @@ Welcome to the ASE_Lab_Assignments wiki!
 
 Here I have installed all the necessary softwares which are going to be used for this course and taken the screenshots of each and every software/application below.
 
-## Github screenshots :
+## GitHub Screenshots :
 
 ![](https://github.com/kusamdinesh/ASE_Lab_Assignments/blob/master/lab1/documentation/Github.JPG)
 
@@ -32,7 +32,7 @@ Here I have installed all the necessary softwares which are going to be used for
 
 ![](https://github.com/kusamdinesh/ASE_Lab_Assignments/blob/master/lab1/documentation/Brackets.JPG)
 
-## Creately Screenshots :
+## Creately Account Screenshots :
 
 ![](https://github.com/kusamdinesh/ASE_Lab_Assignments/blob/master/lab1/documentation/Creately.JPG)
 
