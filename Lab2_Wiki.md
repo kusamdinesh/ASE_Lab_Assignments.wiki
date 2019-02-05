@@ -1,7 +1,11 @@
-## Lab2 Objective : 
+# ## Lab2 Objective : 
 
 A single page application needs to be created showing the weather report and hourly report of the city using Angular 6 and Bootstrap.
 
+## Submitted by :
+
+Dinesh Kumar Reddy Kusam : Class ID - 14
+Sravan Pagadala          : Class ID - 
 
 ![](https://github.com/kusamdinesh/ASE_Lab_Assignments/blob/master/Lab2/Documentation/Page.JPG)
 ![](https://github.com/kusamdinesh/ASE_Lab_Assignments/blob/master/Lab2/Documentation/Output.JPG)
