@@ -22,8 +22,8 @@ Post clicking on the 'Submit' button, the weather related details of the city wi
 The below screen-shot is of the 'Service File' where the GET request to the API file to be made and it will return the object from .json to the app component.
 ![](https://github.com/kusamdinesh/ASE_Lab_Assignments/blob/master/Lab2/Documentation/service.JPG)
 
-The below screen-shot if of 'Temperature component file' where the user enters the details of the city and state, so that the data will be taken as input and sent to the 'Service file'
+The below screen-shot if of 'Temperature component file' where the user enters the details of the city and state, so that the data will be taken as input and sent to the 'Service file' for making a get request.
 ![](https://github.com/kusamdinesh/ASE_Lab_Assignments/blob/master/Lab2/Documentation/Temperature_Component.JPG)
 
-
+The below screen-shot is of the 'Temperature Component HTML file' where the HTML and CSS code of the application is made.
 ![](https://github.com/kusamdinesh/ASE_Lab_Assignments/blob/master/Lab2/Documentation/Temp_Component_HTML.JPG)
