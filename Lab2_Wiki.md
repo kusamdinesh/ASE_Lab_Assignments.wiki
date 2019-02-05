@@ -1,6 +1,6 @@
 # Lab2 Objective : 
 
-A single page application needs to be created showing the weather report and hourly report of the city using Angular 6 and Bootstrap.
+A single page application needs to be created showing the weather report and hourly report of the city using Angular 6, Bootstrap, HTML and CSS.
 
 ## Submitted by :
 
