@@ -2,5 +2,11 @@
 
 A single page application showing the weather report and hourly report using Angular 6 and Bootstrap.
 
-## Code Screen-shots :
+![](https://github.com/kusamdinesh/ASE_Lab_Assignments/blob/master/Lab2/Documentation/Page.JPG)
+![](https://github.com/kusamdinesh/ASE_Lab_Assignments/blob/master/Lab2/Documentation/Output.JPG)
 
+## Code Screen-shots 🥇 
+
+![](https://github.com/kusamdinesh/ASE_Lab_Assignments/blob/master/Lab2/Documentation/service.JPG)
+![](https://github.com/kusamdinesh/ASE_Lab_Assignments/blob/master/Lab2/Documentation/Temperature_Component.JPG)
+![](https://github.com/kusamdinesh/ASE_Lab_Assignments/blob/master/Lab2/Documentation/Temp_Component_HTML.JPG)
