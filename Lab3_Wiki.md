@@ -16,23 +16,23 @@ To create login and Register pages implementing local storage on register page. 
 
 *The home page looks like this to the user showing the options to Login or to register. The user would login to the application if he has already registers or otherwise the user would need to register forst and then try to login.
 
-### The Regsitration page :
+### _The Regsitration page :_
 
 * Post clicking on Register button, the page will re-direct to Regsiter page. Here, the users would be able to enter their information and get themselves registered for logging in.
 
-### The Login page :
+### _The Login page :_
 
 * After getting registered, now the user would be able to login using their credentials.
 
 ## Code Screen-shots 👍 
 
-### Component Files :
+### _Component Files :_
 
-### Service Files :
+### _Service Files :_
 
-### Login HTML file:
+### _Login HTML file:_
 
-### Regsiter HTML file:
+### _Regsiter HTML file:_
 
-### Search HTML file:
+### _Search HTML file:_
 
