@@ -40,9 +40,11 @@ To create login and Register pages implementing local storage on register page. 
 ## Code Screen-shots :
 
 ### _Component Files :_
+* We have taken 4 components namely login, register, item-details and home.
 ![](https://github.com/kusamdinesh/ASE_Lab_Assignments/blob/master/Lab3/Documentation/components.JPG)
 
 ### _Service Files :_
+The below screen-shot is of the 'Service File' 
 ![](https://github.com/kusamdinesh/ASE_Lab_Assignments/blob/master/Lab3/Documentation/service.JPG)
 
 ### _HTML file:_
