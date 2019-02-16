@@ -12,10 +12,11 @@ To create login and Register pages implementing local storage on register page. 
 * The login user would be able to view the required information of the selected item.
 * With the use of IBM Watson text-speech service, the selected item information would be read out.
 
-### The Application Home page :
+### The Regsitration page :
 
 ### The Login page :
 
-### The Regsitration page :
+### The Application Home page :
+
 
 ## Code Screen-shots :
