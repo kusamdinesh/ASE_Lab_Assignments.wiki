@@ -24,7 +24,7 @@ To create login and Register pages implementing local storage on register page. 
 
 * After getting registered, now the user would be able to login using their credentials.
 
-## Code Screen-shots 👍 
+## Code Screen-shots :
 
 ### _Component Files :_
 
