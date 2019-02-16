@@ -1,6 +1,6 @@
 # Lab2 Objective : 
 
-To create login and Register pages implementing local storage on register page. Also to integrate Nutritiox and IBM Watson text to speech APIs in the application.
+To create login and Register pages implementing local storage on register page. Also to integrate _Nutritionix _and _IBM Watson text to speech_ APIs in the application.
 
 ## Submitted by :
 
@@ -14,7 +14,7 @@ To create login and Register pages implementing local storage on register page. 
 
 ### _The Application Home page :_
 
-*The home page looks like this to the user showing the options to Login or to register. The user would login to the application if he has already registers or otherwise the user would need to register forst and then try to login.
+* The home page looks like this to the user showing the options to Login or to register. The user would login to the application if he has already registers or otherwise the user would need to register forst and then try to login.
 
 ### _The Regsitration page :_
 
