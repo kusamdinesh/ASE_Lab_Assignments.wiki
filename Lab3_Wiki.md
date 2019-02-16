@@ -24,6 +24,14 @@ To create login and Register pages implementing local storage on register page. 
 
 * After getting registered, now the user would be able to login using their credentials.
 
+### _Search Page:_
+
+* Post logging into the application, the user would be redirected to the search page where user would be able to search the required item.
+
+### _Search Output Page:_
+
+* Here is how the output page of searched item looks like.
+
 ## Code Screen-shots :
 
 ### _Component Files :_
