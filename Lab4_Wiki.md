@@ -22,17 +22,11 @@ To create a simple Ionic application using ionic templates which is having login
 
 ### _Todo Output Page :_
 
-### _Ionic Lab Screenshots :_
-
 ## Code Screen-shots :
 
 ### _Component Files :_
 
-### _Service Files :_
-
 ### _HTML file:_
-
-### _App Module File:_
 
 ### _Unit test cases :_
 
