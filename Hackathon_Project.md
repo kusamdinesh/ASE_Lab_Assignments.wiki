@@ -4,10 +4,7 @@ Create a tool that takes a research text file as input and gives back Core and p
 
 ## Submitted by :
 
-**Dinesh Kumar Reddy Kusam, 
-**Kartheek Gundlapally, 
-**Abilash Pandit, 
-**Vineeth Dudipalli
+**Dinesh Kumar Reddy Kusam, **Kartheek Gundlapally, **Abilash Pandit, **Vineeth Dudipalli
 
 ## Implementations:
 
