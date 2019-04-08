@@ -1,10 +1,10 @@
-# Assignment_5 Objective : 
+# Project Objective : 
 
-To create an Ionic application with firebase authentication and database. Also to include Cordova plugin Local Notifications in to the application. The data should be stored and seen by the user whenever they login.
+Create a tool that takes a research text file as input and gives back Core and peripheral phrases of the paper as output. Also build a human interface to score and evaluatethe results produced by your algorithm.
 
 ## Submitted by :
 
-**Dinesh Kumar Reddy Kusam :** Class ID - 14 and **Sravan Pagadala :** Class ID - 21
+**Dinesh Kumar Reddy Kusam, **Kartheek Gundlapally, **Abilash Pandit, **Vineeth Dudipalli
 
 ## Implementations:
 
