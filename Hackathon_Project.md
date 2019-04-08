@@ -4,74 +4,18 @@ Create a tool that takes a research text file as input and gives back Core and p
 
 ## Submitted by :
 
-**Dinesh Kumar Reddy Kusam**,
- **Kartheek Gundlapally**, **Abilash Pandit**, **Vineeth Dudipalli**
+**Dinesh Kumar Reddy Kusam**, **Kartheek Gundlapally**, **Abilash Pandit**, **Vineeth Dudipalli**
 
 ## Implementations:
 
-* 
+* Implemented a screen where the user would be able to upload a file.
+* Classified the phrases occured in the file uploaded and displayed it back to the user.
 
 ### _The Home page :_
 
-The home page of the Ionic application looks like this with sign in and registration pages. User could be able to register or signin from this page
-
-![](https://github.com/kusamdinesh/ASE_Lab_Assignments/blob/master/Lab5/Documentation/home.JPG)
-
-### _The Regsitration page validations:_
-
-The registration is having validations if the email id is already exists or the email is invalid.
-
-![](https://github.com/kusamdinesh/ASE_Lab_Assignments/blob/master/Lab5/Documentation/register%20error.JPG)
-
-### _The Regsitration Success page:_
-
-The user could be able to register to the application succesfully if the email is a new one.
-
-![](https://github.com/kusamdinesh/ASE_Lab_Assignments/blob/master/Lab5/Documentation/resiter_success.JPG)
-
-### _The Sign In page :_
-
-Post registering, the user could be able to signin to the application.
-
-![](https://github.com/kusamdinesh/ASE_Lab_Assignments/blob/master/Lab5/Documentation/signin.JPG)
-
-### _Notification List page :_
-
-Post logging into the application, the user would be able to see his previous notification list.
-
-![](https://github.com/kusamdinesh/ASE_Lab_Assignments/blob/master/Lab5/Documentation/notification_list.JPG)
-
-### _Notification add page :_
-
-Here is how the user could be able to add the notification in the application.
-
-![](https://github.com/kusamdinesh/ASE_Lab_Assignments/blob/master/Lab5/Documentation/add_notification.JPG)
-
-### _Firebase Authentication and Data screenshots :_
-
-The firebase authentication is used to store the user login details and the data which is entered by the user in the application. This is how the data is stored in firebase.
-
-![](https://github.com/kusamdinesh/ASE_Lab_Assignments/blob/master/Lab5/Documentation/saved%20firebase%20logins.JPG)
-
-![](https://github.com/kusamdinesh/ASE_Lab_Assignments/blob/master/Lab5/Documentation/database.JPG)
-
-## Code Screen-shots :
-
-### _App Module file :_
-
-![](https://github.com/kusamdinesh/ASE_Lab_Assignments/blob/master/Lab5/Documentation/appmodulets.JPG)
-
 ### _Component files :_
 
-![](https://github.com/kusamdinesh/ASE_Lab_Assignments/blob/master/Lab5/Documentation/tab1pagets.JPG)
-
-![](https://github.com/kusamdinesh/ASE_Lab_Assignments/blob/master/Lab5/Documentation/tab2pagets.JPG)
-
 ### _HTML Files :_
-
-![](https://github.com/kusamdinesh/ASE_Lab_Assignments/blob/master/Lab5/Documentation/tab1html.JPG)
-
-![](https://github.com/kusamdinesh/ASE_Lab_Assignments/blob/master/Lab5/Documentation/tab2html.JPG)
 
 
 
