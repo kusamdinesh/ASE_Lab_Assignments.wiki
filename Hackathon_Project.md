@@ -11,11 +11,10 @@ Create a tool that takes a research text file as input and gives back Core and p
 * Implemented a screen where the user would be able to upload a file.
 * Classified the phrases occured in the file uploaded and displayed it back to the user.
 
-### _The Home page :_
+### _The Python code file :_
 
-### _Component files :_
+### _Output files :_
 
-### _HTML Files :_
 
 
 
