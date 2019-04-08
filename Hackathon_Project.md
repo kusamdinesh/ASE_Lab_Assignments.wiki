@@ -4,13 +4,14 @@ Create a tool that takes a research text file as input and gives back Core and p
 
 ## Submitted by :
 
-**Dinesh Kumar Reddy Kusam, **Kartheek Gundlapally, **Abilash Pandit, **Vineeth Dudipalli
+**Dinesh Kumar Reddy Kusam, 
+**Kartheek Gundlapally, 
+**Abilash Pandit, 
+**Vineeth Dudipalli
 
 ## Implementations:
 
-* Created an Ionic application using firebase authentication and database for storing the data.
-* Included cordova plugin Local Notifications into the application.
-* The data is stored in firebase database and the user could see their data whenever they login to the application.
+* 
 
 ### _The Home page :_
 
